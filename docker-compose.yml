@@ -1,0 +1,7 @@
+services:
+  pdf-toolbox:
+    build: .
+    image: pdf-toolbox:latest
+    restart: unless-stopped
+    ports:
+      - "${PDF_TOOLBOX_PORT:-10090}:10090"

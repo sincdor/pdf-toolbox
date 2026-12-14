@@ -1,0 +1,1 @@
+NimbusSans.pfb is Nimbus Sans L Regular (NimbusSanL-Regu), from the URW fonts package. Copyright (URW)++ Design & Development and Valek Filippov, as stated in the font. Distributed under the GNU General Public License version 2; see COPYING. This fixture is used only in unit tests.

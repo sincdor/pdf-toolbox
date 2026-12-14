@@ -1,0 +1,1 @@
+PT<->EN translation models (tiny, v1.0) from Mozilla Firefox Translations (https://github.com/mozilla/firefox-translations-models), licensed MPL-2.0. Downloaded from firefox-settings-attachments.cdn.mozilla.net, sha256 verified against the Remote Settings records.

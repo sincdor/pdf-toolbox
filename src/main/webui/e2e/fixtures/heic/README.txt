@@ -1,0 +1,1 @@
+h2a-*.heic: heic2any demo files (MIT, github.com/alexcorvi/heic2any). libheif-example.heic: libheif examples (github.com/strukturag/libheif). ignore_1 = image sequence, ignore_2 = L-HEVC (expected unsupported).

@@ -1,0 +1,7 @@
+# Origin separation deployment
+
+Production builds require `VITE_SITE_URL` and `VITE_APP_ORIGIN` to be distinct exact HTTPS origins (no path or trailing slash). Configure both values for both builds. Local development uses separate localhost ports 10092 and 10091. Deploy `dist-site` and `dist` to their respective origins, and apply the generated `_headers` policies via the host or the [Vercel configuration](../../../../docs/VERCEL.md). HSTS is intended for HTTPS production. The app's root-scoped service worker and file handlers must only be deployed on the app origin. Test CSP, camera, downloads, OCR and offline updates on the actual host before release.
+
+No document data is transferred between origins. Site navigation carries only a known tool identifier and language. The current public site does not load ads, consent providers or analytics; enabling those requires a later phase and a separate security and consent review. Tool pages contain no ad slots.
+
+Do not deploy third-party scripts on any legacy origin that may contain saved documents or signatures. An origin cannot directly read another origin's storage. Keep the old origin and its data intact, and defer reuse as a public site until a user-controlled local export/import recovery workflow is implemented and verified. No automatic migration or deletion is provided. Users can continue using their existing data on the legacy origin in the meantime. Validate actual storage, service-worker scope and headers before changing DNS or hosting.

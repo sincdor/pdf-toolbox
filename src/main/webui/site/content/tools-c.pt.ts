@@ -1,0 +1,342 @@
+import type { ToolPageContent } from '../types';
+
+export const toolsCPt: ToolPageContent[] = [
+  {
+    id: 'jpg2pdf', slug: 'jpg-para-pdf', app: 'organize', name: 'JPG para PDF',
+    title: 'JPG para PDF grátis: converte fotografias sem enviar',
+    description: 'Converte fotografias JPG e PNG em PDF no teu browser, uma imagem por página, com ordem à tua escolha. Grátis, sem conta e sem enviar os ficheiros.',
+    h1: 'Converter JPG para PDF',
+    intro: 'Transforma fotografias e digitalizações em imagem num único PDF pronto a enviar. Cada imagem passa a ser uma página e podes reordenar tudo antes de exportar. A conversão acontece no teu dispositivo.',
+    steps: [
+      'Abre a ferramenta e clica em “Escolher ficheiros” (ou arrasta as imagens para a zona “Arrasta PDFs ou imagens para aqui”). Podes escolher várias imagens de uma vez.',
+      'Cada imagem aparece como uma página. Arrasta as páginas para mudar a ordem ou usa “Mover para a esquerda” e “Mover para a direita”.',
+      'Se alguma fotografia ficou de lado, seleciona-a e usa “Rodar para a direita” ou “Rodar para a esquerda”.',
+      'Apaga as imagens que não queres com “Apagar” (podes desfazer com Ctrl+Z).',
+      'Clica em “Exportar PDF”, escolhe o nome do ficheiro e o formato “Normal”.',
+      'Se o ficheiro ficar demasiado grande, volta ao diálogo de exportação e ativa “Reduzir o tamanho do ficheiro”.',
+    ],
+    sections: [
+      { h: 'O que acontece a cada imagem', p: [
+        'Cada imagem é colocada numa página A4. Se a fotografia for mais larga do que alta, a página fica na horizontal; caso contrário fica na vertical. A imagem é ajustada para caber inteira na página, sem cortes e sem deformações, e fica centrada. As fotografias dos telemóveis são lidas com a orientação correta guardada no ficheiro.',
+        'Os formatos mais comuns, como JPG e PNG, são aceites. Fotografias HEIC do iPhone têm uma página própria, porque exigem um descodificador especial. Se tens ficheiros noutros formatos, a aplicação diz-te que não são suportados em vez de os ignorar em silêncio.',
+      ] },
+      { h: 'Casos de uso frequentes', ul: [
+        'Juntar fotografias de faturas ou recibos num só PDF para o IRS ou para a contabilidade.',
+        'Reunir as páginas de um contrato de arrendamento fotografadas com o telemóvel numa única cópia.',
+        'Compor um dossiê de candidatura com o certificado de habilitações, o comprovativo de morada e outros documentos em imagem.',
+        'Enviar uma declaração assinada à mão e fotografada, sem teres de escrever vários anexos num e-mail.',
+        'Preparar fotografias para um portal que só aceita um ficheiro PDF por submissão.',
+      ] },
+      { h: 'Qualidade e tamanho', p: [
+        'As fotografias PNG são incorporadas tal como estão. As restantes são redesenhadas e guardadas como JPEG com qualidade elevada, para o texto de um documento fotografado continuar legível. Uma fotografia de telemóvel moderna pode ter vários megabytes, por isso um PDF com dez fotografias pode ser grande. Antes de submeter num portal, confirma o limite de tamanho indicado nesse portal e, se for preciso, usa as opções de compressão na exportação.',
+        'Para documentos em papel, uma boa luz e a câmara de frente para a folha melhoram mais o resultado do que qualquer ajuste posterior.',
+      ] },
+      { h: 'Privacidade', p: [
+        'As imagens são lidas e convertidas no teu browser. Não são enviadas para nenhum servidor, não é preciso criar conta e, depois de a página carregar, a ferramenta continua a funcionar sem ligação à internet. Os ficheiros originais nunca são alterados: a exportação cria sempre um PDF novo.',
+      ] },
+      { h: 'Se algo não correr bem', ul: [
+        'A imagem não abre: confirma que é uma imagem normal e não um ficheiro protegido ou corrompido. Se for uma fotografia HEIC, usa a página HEIC para PDF.',
+        'A ordem está errada: seleciona a página e usa as setas de mover, ou arrasta-a para a posição certa antes de exportar.',
+        'O PDF ficou muito pesado: reduz o número de imagens, ou ativa a compressão na exportação.',
+        'A página ficou com margens brancas: é normal, porque a imagem mantém as proporções dentro da folha A4.',
+      ] },
+    ],
+    faq: [
+      ['Como converter JPG para PDF sem instalar nada?', 'Abre a ferramenta no browser, escolhe as imagens, ordena-as e clica em “Exportar PDF”. Não há instalação nem conta.'],
+      ['Posso juntar várias fotografias num só PDF?', 'Sim. Cada imagem torna-se uma página e podes reordenar, rodar e apagar páginas antes de exportar.'],
+      ['As minhas fotografias são enviadas para algum servidor?', 'Não. A conversão é feita no teu dispositivo e os ficheiros não saem dele.'],
+      ['Funciona com PNG?', 'Sim, PNG e JPG são aceites. Para HEIC do iPhone, usa a página própria de HEIC para PDF.'],
+      ['Qual é o tamanho das páginas?', 'As imagens são ajustadas a uma página A4, na vertical ou na horizontal conforme a forma da imagem, sem cortar nem deformar.'],
+      ['Posso misturar imagens e PDFs?', 'Sim. Podes adicionar PDFs e imagens ao mesmo documento e exportar tudo num único ficheiro.'],
+    ],
+    related: ['heic', 'merge', 'compress', 'organize', 'rotate'],
+  },
+  {
+    id: 'word', slug: 'pdf-para-word', app: 'text', name: 'PDF para Word',
+    title: 'PDF para Word (DOCX) grátis e sem enviar ficheiros',
+    description: 'Converte PDF para Word (DOCX) no browser, com texto editável e algumas tabelas. Funcionalidade experimental, grátis e sem enviar os teus ficheiros.',
+    h1: 'Converter PDF para Word (DOCX)',
+    intro: 'Obtém um documento Word com o texto do teu PDF para o poderes editar. A conversão é experimental e reconstrói o texto, por isso a disposição original pode não ser mantida. Tudo acontece no teu dispositivo.',
+    steps: [
+      'Abre a ferramenta e escolhe o PDF com “Escolher ficheiros”.',
+      'No grupo “Converter” da barra de ferramentas, abre “PDF para texto”.',
+      'Em “Formato”, escolhe “Word (DOCX, experimental)”. Aparece um aviso sobre possíveis perdas de conteúdo.',
+      'Se só precisas de algumas páginas, preenche “Intervalo de páginas (vazio para todas)”, por exemplo 2-5.',
+      'Clica em “Converter” e acompanha o progresso página a página. Podes cancelar a meio.',
+      'Revê a “Pré-visualização” e clica em “Descarregar” para obter o ficheiro .docx.',
+    ],
+    sections: [
+      { h: 'O que o ficheiro Word contém', p: [
+        'O documento contém o texto reconstruído do PDF, com as linhas próximas agrupadas em parágrafos, os títulos mais prováveis identificados, as quebras de página mantidas e algumas tabelas conservadoras. Alguns estilos, como negrito e itálico, são mantidos quando o nome do tipo de letra os indica.',
+        'Não é uma cópia fiel da página. Imagens, tabelas complexas, colunas múltiplas e a posição exata dos elementos podem perder-se. A própria aplicação avisa que o resultado deve ser revisto antes de ser usado.',
+      ] },
+      { h: 'PDFs digitalizados e OCR', p: [
+        'Se uma página for uma imagem (por exemplo, um documento digitalizado), a aplicação usa o reconhecimento de texto (OCR) incluído, em português ou inglês consoante o idioma da interface. O OCR pode confundir carateres parecidos, falhar em letra pequena ou em fotografias tortas, por isso lê o resultado com atenção, sobretudo números, datas e valores.',
+        'Páginas com marcações, recortes ou texto editado na aplicação também são reconhecidas a partir da imagem da página composta, para que o resultado corresponda ao que vês. Ficheiros com zonas ocultadas seguras não expõem o texto que foi escondido.',
+      ] },
+      { h: 'Quando faz sentido', ul: [
+        'Reutilizar o texto de um contrato ou de uma minuta para o adaptar, sabendo que vais rever a formatação.',
+        'Copiar o conteúdo de uma carta ou de um regulamento para o editar sem escrever tudo de novo.',
+        'Obter o texto de um documento antigo digitalizado para o pesquisar e citar.',
+        'Se precisas apenas de texto simples, escolhe TXT ou Markdown no mesmo diálogo: são mais fiáveis do que o Word.',
+      ] },
+      { h: 'Privacidade', p: [
+        'O PDF é lido e convertido no teu browser e o ficheiro Word é gerado ali mesmo. Nada é enviado para servidores, não precisas de conta e, depois de a página carregar, também funciona sem internet. O conversor de Word é carregado apenas quando o escolhes.',
+      ] },
+      { h: 'Resolução de problemas', ul: [
+        'O texto aparece com erros: provavelmente a página é uma digitalização. Experimenta um ficheiro com melhor qualidade ou revê e corrige manualmente.',
+        'A tabela ficou desalinhada: para tabelas, tenta a ferramenta PDF para Excel, que permite ajustar as colunas.',
+        'O PDF tem palavra-passe: introduz-a quando a aplicação a pedir.',
+        'A conversão demora: documentos longos ou digitalizados exigem OCR, que é mais lento. Usa o intervalo de páginas para converter por partes.',
+      ] },
+    ],
+    faq: [
+      ['Posso converter PDF para Word de graça?', 'Sim. A funcionalidade é gratuita, não pede conta e funciona no browser. É experimental, por isso o resultado deve ser revisto.'],
+      ['O Word mantém a formatação do PDF?', 'Não de forma fiel. O texto, os parágrafos, alguns títulos e algumas tabelas são mantidos, mas imagens e disposição podem perder-se.'],
+      ['Funciona com PDFs digitalizados?', 'Sim, através de OCR em português ou inglês, mas o reconhecimento pode ter erros que deves corrigir.'],
+      ['O meu PDF é enviado para algum servidor?', 'Não. A conversão acontece no teu dispositivo.'],
+      ['Posso converter só algumas páginas?', 'Sim. Indica um intervalo, como 1-3, no campo “Intervalo de páginas”.'],
+      ['Há alternativas ao Word?', 'No mesmo diálogo podes obter TXT ou Markdown, que são mais simples e fiáveis.'],
+    ],
+    related: ['pdftotext', 'excel', 'ocr', 'translate', 'edittext'],
+  },
+  {
+    id: 'excel', slug: 'pdf-para-excel', app: 'tables', name: 'PDF para Excel',
+    title: 'PDF para Excel (XLSX, CSV) grátis, sem enviar ficheiros',
+    description: 'Converte tabelas de PDF para Excel (XLSX) ou CSV no browser: deteta as tabelas, ajusta as colunas e descarrega. Grátis e sem enviar os teus ficheiros.',
+    h1: 'Converter PDF para Excel (XLSX e CSV)',
+    intro: 'Extrai as tabelas de um PDF com texto selecionável para uma folha de cálculo. Revês as tabelas detetadas, ajustas os limites das colunas e descarregas em XLSX ou CSV, sem enviar o documento.',
+    steps: [
+      'Abre a ferramenta e escolhe o PDF com “Escolher ficheiros”.',
+      'No grupo “Converter”, abre “PDF para Excel” e clica em “Detetar tabelas”.',
+      'Aguarda a análise página a página; no fim vês quantas tabelas foram detetadas e quantas páginas foram ignoradas.',
+      'Seleciona as tabelas que queres exportar e confere a pré-visualização das células.',
+      'Se as colunas estiverem mal separadas, ajusta os “Limites das colunas”, ou usa “Adicionar limite” e “Remover”.',
+      'Clica em “Descarregar XLSX” ou “Descarregar CSV”.',
+    ],
+    sections: [
+      { h: 'Como funciona a deteção', p: [
+        'A ferramenta lê o texto selecionável do PDF e procura alinhamentos de linhas e colunas. Cada tabela candidata aparece com o número da página, e podes escolher quais exportar. Como a deteção é aproximada, a aplicação pede-te para rever sempre os resultados, e as posições das colunas são editáveis, em pontos.',
+        'No XLSX, cada tabela escolhida fica numa folha separada. No CSV, as tabelas são juntas no mesmo ficheiro, separadas por linhas em branco. Para evitar que uma folha de cálculo execute fórmulas inesperadas, o CSV neutraliza células que começam por carateres como o sinal de igual.',
+      ] },
+      { h: 'Números e datas', p: [
+        'Só números inequívocos com ponto decimal e datas no formato ISO (2024-03-05) são tratados como números e datas. Valores como “1.234,56”, escritos à portuguesa, ficam como texto, pelo que podes ter de os converter na folha de cálculo. É uma opção prudente para não alterar valores sem querer.',
+      ] },
+      { h: 'Onde costuma ser útil', ul: [
+        'Passar para uma folha as linhas de um extrato ou de uma lista de despesas para as somar e ordenar.',
+        'Reorganizar o mapa de despesas de um condomínio recebido em PDF.',
+        'Reunir os valores de uma tabela de preços ou de uma lista de rendas.',
+        'Preparar dados para o IRS ou para a contabilidade sem os digitar à mão.',
+      ] },
+      { h: 'Limites importantes', ul: [
+        'Páginas digitalizadas não passam por OCR nesta ferramenta: se o PDF for uma imagem, não há texto para ler.',
+        'Páginas alteradas na aplicação, com formulários, anotações ou conteúdo que não possa ser extraído com segurança são ignoradas.',
+        'Células unidas e células com várias linhas podem ser mal interpretadas.',
+        'Podes cancelar a análise a meio, mas uma operação individual sobre uma página pode demorar a parar.',
+      ] },
+      { h: 'Privacidade', p: [
+        'A análise e a criação do ficheiro acontecem no browser. O PDF não é enviado, não há conta e, depois do primeiro carregamento, a ferramenta funciona sem ligação.',
+      ] },
+    ],
+    faq: [
+      ['Como passar uma tabela de PDF para Excel?', 'Abre o PDF, escolhe “PDF para Excel”, clica em “Detetar tabelas”, confere as colunas e descarrega em XLSX.'],
+      ['Posso converter um PDF digitalizado?', 'Não com esta ferramenta, porque não faz OCR. O PDF precisa de ter texto selecionável.'],
+      ['Qual a diferença entre XLSX e CSV?', 'O XLSX guarda cada tabela numa folha separada. O CSV junta as tabelas num só ficheiro de texto.'],
+      ['Os números ficam como números?', 'Só os números com ponto decimal inequívoco e datas ISO. Os restantes ficam como texto e podes convertê-los na folha de cálculo.'],
+      ['Posso corrigir colunas mal detetadas?', 'Sim. Ajusta, adiciona ou remove limites de colunas antes de descarregar.'],
+      ['O ficheiro é enviado para a Internet?', 'Não. Tudo é feito no teu dispositivo.'],
+    ],
+    related: ['word', 'pdftotext', 'ocr', 'extractimages', 'compare'],
+  },
+  {
+    id: 'protect', slug: 'proteger-pdf', app: 'export', name: 'Proteger PDF',
+    title: 'Proteger PDF com palavra-passe, sem enviar ficheiros',
+    description: 'Protege um PDF com palavra-passe e encriptação AES-256 diretamente no browser, com permissões de impressão e cópia. Grátis e sem enviar o ficheiro.',
+    h1: 'Proteger um PDF com palavra-passe',
+    intro: 'Define uma palavra-passe de abertura para que só quem a conhecer consiga abrir o PDF. A encriptação é aplicada na exportação, no teu browser, e o documento original nunca sai do teu dispositivo.',
+    steps: [
+      'Abre a ferramenta e escolhe o PDF com “Escolher ficheiros”. Organiza as páginas se for preciso.',
+      'Clica em “Exportar PDF”.',
+      'Ativa “Proteger com palavra-passe”.',
+      'Escreve a “Palavra-passe de abertura” e repete-a em “Confirmar palavra-passe”. Usa “Mostrar palavras-passe” para conferir o que escreveste.',
+      'Opcionalmente, define uma “Palavra-passe de proprietário” e decide se permites impressão, cópia de texto e imagens e edição.',
+      'Exporta e guarda o ficheiro. Abre-o num leitor de PDF para confirmar que pede a palavra-passe.',
+    ],
+    sections: [
+      { h: 'O que é aplicado', p: [
+        'O PDF exportado é encriptado com AES-256 através da biblioteca de PDF incluída na aplicação. A palavra-passe de abertura é necessária para ver o conteúdo. Cada palavra-passe pode ter até 127 bytes em UTF-8, o que dá menos carateres se usares acentos ou símbolos.',
+        'A palavra-passe de proprietário é opcional. Se não a indicares, a aplicação cria uma aleatória que não é guardada, e ninguém a poderá usar. Tem de ser diferente da de abertura.',
+      ] },
+      { h: 'Permissões: o que podem e não podem fazer', p: [
+        'Podes desativar a impressão, a cópia de texto e imagens e a edição. Estas permissões são marcadas no ficheiro, mas dependem de o leitor de PDF as respeitar. Não são uma barreira técnica contra programas que as ignorem. A proteção forte vem da palavra-passe de abertura.',
+      ] },
+      { h: 'Boas práticas', ul: [
+        'Escolhe uma palavra-passe longa e que não uses noutros sítios. Uma frase de várias palavras é mais segura e mais fácil de lembrar.',
+        'Envia a palavra-passe por um canal diferente do PDF, por exemplo por mensagem, e não no mesmo e-mail.',
+        'Guarda a palavra-passe num gestor de palavras-passe. Se a perderes, a aplicação não a consegue recuperar.',
+        'Para documentos com NIF, IBAN ou cópia do Cartão de Cidadão, a palavra-passe é uma camada adicional: antes de partilhares, considera ocultar os dados que o destinatário não precisa de ver.',
+        'Confirma se o destinatário, como um portal ou um serviço público, aceita PDFs protegidos, porque alguns sistemas não conseguem abri-los.',
+      ] },
+      { h: 'Privacidade', p: [
+        'A palavra-passe e o documento ficam no browser. Não são enviados para servidores, e a encriptação é feita localmente. A aplicação não guarda a palavra-passe depois de exportares. Se o teu browser não permitir criptografia segura, aparece um erro e o ficheiro não é protegido.',
+      ] },
+      { h: 'Resolução de problemas', ul: [
+        'Aparece “Não foi possível proteger o PDF”: confirma que o browser permite criptografia segura e usa uma versão atual.',
+        '“As palavras-passe de abertura não coincidem”: volta a escrever as duas com “Mostrar palavras-passe” ativo.',
+        'Já tens um PDF protegido e queres alterá-lo: abre-o com a palavra-passe e exporta-o outra vez, com uma nova ou sem proteção.',
+      ] },
+    ],
+    faq: [
+      ['Como pôr palavra-passe num PDF?', 'Abre o PDF, clica em “Exportar PDF”, ativa “Proteger com palavra-passe”, define a palavra-passe e exporta.'],
+      ['Que encriptação é usada?', 'AES-256, aplicada no teu browser na altura da exportação.'],
+      ['Posso recuperar uma palavra-passe esquecida?', 'Não. A aplicação não guarda a palavra-passe nem a consegue recuperar, por isso guarda-a em segurança.'],
+      ['O PDF é enviado para algum servidor para ser protegido?', 'Não. A proteção é feita localmente, no teu dispositivo.'],
+      ['As permissões de impressão e cópia são infalíveis?', 'Não. Dependem de o leitor de PDF as respeitar; a proteção principal é a palavra-passe de abertura.'],
+      ['Qual é o tamanho máximo da palavra-passe?', 'Até 127 bytes em UTF-8; acentos e símbolos ocupam mais de um byte.'],
+      ['Posso proteger vários PDFs de uma vez?', 'Sim, o processamento em lote tem uma opção de palavra-passe para proteger PDFs.'],
+    ],
+    related: ['unlock', 'redact', 'batch', 'compress', 'personaldata'],
+  },
+  {
+    id: 'unlock', slug: 'desbloquear-pdf', app: 'organize', name: 'Desbloquear PDF',
+    title: 'Desbloquear PDF com a palavra-passe, sem enviar ficheiros',
+    description: 'Abre um PDF protegido com a palavra-passe que já conheces e exporta uma cópia sem proteção, tudo no browser. Grátis e sem enviar o ficheiro.',
+    h1: 'Desbloquear um PDF protegido por palavra-passe',
+    intro: 'Se já tens a palavra-passe, podes abrir o PDF e exportar uma cópia que deixa de a pedir. Esta ferramenta não adivinha nem quebra palavras-passe: precisa da correta. Tudo acontece no teu dispositivo.',
+    steps: [
+      'Abre a ferramenta e escolhe o PDF com “Escolher ficheiros”.',
+      'Quando aparecer “Abrir PDF protegido”, escreve a “Palavra-passe” e clica em “Abrir”. Se estiver errada, vês “Palavra-passe incorreta. Tenta novamente.”',
+      'Organiza as páginas se quiseres: rodar, apagar ou reordenar.',
+      'Clica em “Exportar PDF” e deixa “Proteger com palavra-passe” desativado.',
+      'Guarda o novo ficheiro. Ao abri-lo, já não pede palavra-passe.',
+    ],
+    sections: [
+      { h: 'O que esta ferramenta faz e não faz', p: [
+        'Remove a necessidade de introduzir a palavra-passe de cada vez que abres o ficheiro, desde que a conheças. Não recupera palavras-passe esquecidas, não contorna proteções de ficheiros que não te pertencem e não tenta adivinhar. Se não souberes a palavra-passe, não há forma de abrir o PDF aqui.',
+        'Usa-a apenas em documentos teus ou que tenhas autorização para desbloquear, por exemplo um extrato bancário protegido cuja palavra-passe te foi comunicada.',
+      ] },
+      { h: 'Como fica o ficheiro exportado', p: [
+        'As páginas de um PDF protegido são convertidas em imagens ao exportar. Isto significa que o texto deixa de ser selecionável e pesquisável, e que os campos de formulário deixam de ser editáveis. Enquanto o documento está aberto, os campos de formulário são apenas de leitura. O resultado parece igual ao original, mas é mais parecido com uma digitalização.',
+        'Por consequência, o ficheiro pode ficar maior do que o original. Se precisares de o reduzir, usa “Reduzir o tamanho do ficheiro” na exportação. Se precisares de texto pesquisável, passa o resultado pela ferramenta de OCR.',
+      ] },
+      { h: 'Casos de uso', ul: [
+        'Guardar uma cópia sem palavra-passe de um recibo ou extrato para o arquivo pessoal.',
+        'Juntar um PDF protegido com outros documentos num só ficheiro, depois de o abrires com a palavra-passe.',
+        'Assinar um documento protegido cuja palavra-passe recebeste.',
+        'Remover a proteção antes de submeter o ficheiro num portal que não aceita PDFs protegidos.',
+      ] },
+      { h: 'Privacidade', p: [
+        'A palavra-passe que escreves é usada no teu browser para abrir o ficheiro. Nem o PDF nem a palavra-passe são enviados para servidores. Depois de carregar a página, a ferramenta funciona também offline.',
+      ] },
+      { h: 'Resolução de problemas', ul: [
+        'A palavra-passe é rejeitada: confirma maiúsculas, minúsculas, espaços e acentos, ou tenta com o teclado sem corretor automático.',
+        'Quero manter o texto selecionável: nos PDFs protegidos as páginas são sempre exportadas como imagem; usa o OCR depois.',
+        'O PDF está corrompido: experimenta abri-lo noutro leitor para ver se o ficheiro está íntegro.',
+      ] },
+    ],
+    faq: [
+      ['Como tirar a palavra-passe de um PDF?', 'Abre-o com a palavra-passe correta na aplicação e exporta uma cópia com “Proteger com palavra-passe” desligado.'],
+      ['Posso desbloquear um PDF sem saber a palavra-passe?', 'Não. A ferramenta precisa da palavra-passe correta e não tenta adivinhá-la nem contorná-la.'],
+      ['O texto continua selecionável depois de desbloquear?', 'Não. As páginas de PDFs protegidos são exportadas como imagens; podes usar o OCR para voltar a ter texto pesquisável.'],
+      ['O PDF desbloqueado é enviado para algum servidor?', 'Não. Tudo acontece no teu browser.'],
+      ['Os campos de formulário continuam a funcionar?', 'Não. Em PDFs protegidos os campos são apenas de leitura e deixam de ser editáveis na exportação.'],
+      ['É legal desbloquear um PDF?', 'Usa a ferramenta só em ficheiros teus ou com autorização de quem os protegeu.'],
+    ],
+    related: ['protect', 'ocr', 'compress', 'merge', 'sign'],
+  },
+  {
+    id: 'rotate', slug: 'rodar-pdf', app: 'organize', name: 'Rodar PDF',
+    title: 'Rodar PDF online grátis, sem enviar os teus ficheiros',
+    description: 'Roda páginas de PDF 90 graus para a esquerda ou direita e guarda um PDF novo, tudo no browser. Corrige páginas de lado, grátis e sem enviar ficheiros.',
+    h1: 'Rodar páginas de um PDF',
+    intro: 'Corrige páginas digitalizadas de lado ou ao contrário e guarda o resultado num PDF novo. Podes rodar uma página, várias ou todas, e a alteração só é aplicada na exportação, sem tocar no original.',
+    steps: [
+      'Abre a ferramenta e escolhe o PDF com “Escolher ficheiros”.',
+      'Clica numa página para a selecionar. Usa Ctrl ou Shift para escolher várias, ou Ctrl+A para escolher todas.',
+      'Escolhe “Rodar para a direita” ou “Rodar para a esquerda”; cada clique roda 90 graus. Também há botões na própria miniatura da página.',
+      'Confirma na miniatura que a orientação ficou correta. Se te enganaste, usa Ctrl+Z para desfazer.',
+      'Clica em “Exportar PDF” e guarda o ficheiro.',
+    ],
+    sections: [
+      { h: 'Quando é útil rodar um PDF', p: [
+        'O caso mais comum é o de uma digitalização feita pelo scanner com uma folha em paisagem ou colocada ao contrário. Outro é o de um PDF onde só uma página, como um mapa ou um quadro, foi criada na horizontal. Também acontece com fotografias de documentos convertidas em PDF.',
+        'Se tens páginas verticais e horizontais misturadas e queres que todas sigam uma só orientação, seleciona apenas as que estão de lado e roda-as.',
+      ] },
+      { h: 'Exemplos práticos', ul: [
+        'Corrigir um contrato de arrendamento digitalizado em que uma das folhas ficou de lado.',
+        'Pôr na posição certa um comprovativo fotografado antes de o juntar a um dossiê de IRS.',
+        'Alinhar o verso de um documento digitalizado, depois de usares “Intercalar” para juntar frentes e versos.',
+        'Endireitar uma única página antes de a assinar ou de a numerar.',
+      ] },
+      { h: 'O que muda no ficheiro', p: [
+        'A rotação é aplicada como uma alteração da orientação da página, sem perda de qualidade nem alteração do texto, que continua selecionável. Se aplicares várias rotações à mesma página, elas somam-se. A rotação faz parte das alterações da área de trabalho e é refletida em tudo o que fizeres a seguir, como assinar, numerar ou recortar, porque as marcas usam a orientação já corrigida.',
+        'O original nunca é modificado: só o PDF exportado tem as páginas rodadas. Se exportares apenas uma seleção, as outras páginas não entram no ficheiro novo.',
+      ] },
+      { h: 'Privacidade', p: [
+        'A rotação é feita no browser. O PDF não é enviado para nenhum servidor, não é preciso conta e a ferramenta continua a funcionar sem ligação depois do primeiro carregamento.',
+      ] },
+      { h: 'Resolução de problemas', ul: [
+        'A página roda mas o visor mostra a antiga: aguarda um instante, as miniaturas atualizam-se depois de a rotação ser aplicada.',
+        'Rodei a página errada: usa Ctrl+Z ou roda no sentido contrário.',
+        'Quero rodar todas as páginas: usa Ctrl+A e depois o botão de rotação.',
+        'O PDF tem palavra-passe: introduz-a quando a aplicação a pedir; o resultado exportado será composto por imagens.',
+      ] },
+    ],
+    faq: [
+      ['Como rodar uma página de um PDF?', 'Seleciona a página e clica em “Rodar para a direita” ou “Rodar para a esquerda”, depois exporta.'],
+      ['Posso rodar só uma página?', 'Sim. Seleciona apenas essa página; as outras ficam como estão.'],
+      ['Rodar o PDF altera o ficheiro original?', 'Não. O original fica intacto e é criado um PDF novo na exportação.'],
+      ['O texto continua selecionável depois de rodar?', 'Sim. A rotação não converte o texto em imagem.'],
+      ['Posso rodar todas as páginas de uma vez?', 'Sim. Seleciona todas com Ctrl+A e roda.'],
+      ['O PDF é enviado para algum servidor?', 'Não. Tudo é feito no teu browser.'],
+    ],
+    related: ['organize', 'removepages', 'merge', 'crop', 'split'],
+  },
+  {
+    id: 'removepages', slug: 'remover-paginas-pdf', app: 'organize', name: 'Remover páginas de PDF',
+    title: 'Remover páginas de PDF grátis, sem enviar ficheiros',
+    description: 'Apaga páginas de um PDF, encontra páginas em branco e duplicadas e exporta um PDF mais limpo, tudo no browser. Grátis e sem enviar os teus ficheiros.',
+    h1: 'Remover páginas de um PDF',
+    intro: 'Apaga as páginas que não queres, incluindo páginas em branco e duplicadas, e exporta um PDF novo. Tudo é feito no teu browser e podes desfazer qualquer eliminação antes de exportar.',
+    steps: [
+      'Abre a ferramenta e escolhe o PDF com “Escolher ficheiros”.',
+      'Seleciona as páginas a eliminar: clica numa, Ctrl ou Shift para várias, e vê o contador “… selecionadas”.',
+      'Clica em “Apagar” ou prime a tecla Delete. Aparece uma notificação com a opção “Desfazer”.',
+      'Para limpar páginas vazias, abre “Remover páginas em branco” no grupo “Páginas” e revê a seleção sugerida.',
+      'Para repetições, abre “Encontrar páginas duplicadas” e confirma em “Confirmar eliminação”.',
+      'Clica em “Exportar PDF” e guarda o ficheiro sem as páginas apagadas.',
+    ],
+    sections: [
+      { h: 'Três formas de remover páginas', ul: [
+        'Manualmente: seleciona e apaga. É a forma mais direta quando sabes exatamente quais são.',
+        'Páginas em branco: a análise sugere páginas quase vazias, com uma “Sensibilidade” ajustável. Revê as miniaturas antes de apagar; páginas com marcações nunca são selecionadas automaticamente.',
+        'Páginas duplicadas: a ferramenta agrupa páginas semelhantes e sugere manter a primeira de cada grupo. A comparação é visual, por isso confirma sempre com os teus olhos.',
+      ] },
+      { h: 'Quando se usa', p: [
+        'Depois de digitalizar com um scanner de dupla face, ficam muitas vezes versos em branco que só ocupam espaço. Também é comum receber um PDF com a página de rosto de uma empresa que não queres reencaminhar, ou um ficheiro com uma página repetida por engano.',
+        'Para entregar um comprovativo em portais ou de ficheiro em ficheiro, retirar páginas de anexos desnecessários também diminui o tamanho. Se queres manter só um intervalo e criar vários ficheiros, a ferramenta de dividir é mais adequada.',
+      ] },
+      { h: 'Segurança nas eliminações', p: [
+        'Nada é apagado do ficheiro original. As páginas saem apenas do documento de trabalho e do PDF exportado, e podes recuperá-las com Ctrl+Z enquanto não fechares o documento. Uma ressalva importante: remover páginas não oculta informação sensível que continue nas páginas que ficam. Para isso, usa a ocultação segura.',
+        'Além disso, a deteção de páginas em branco e duplicadas é aproximada: digitalizações com sombras ou texto muito ténue podem enganar a análise. Por isso, a aplicação pede revisão e confirmação.',
+      ] },
+      { h: 'Privacidade', p: [
+        'A análise de páginas e a exportação decorrem no browser. Os documentos não são enviados, não há contas e a ferramenta funciona sem rede depois de carregada.',
+      ] },
+      { h: 'Resolução de problemas', ul: [
+        'Apaguei páginas a mais: usa “Desfazer” na notificação ou Ctrl+Z.',
+        'A análise de páginas em branco não encontrou nada: aumenta a “Sensibilidade” e volta a rever.',
+        'Uma página quase vazia não foi sugerida: pode ter marcações ou ruído de digitalização; seleciona-a manualmente.',
+      ] },
+    ],
+    faq: [
+      ['Como apagar uma página de um PDF?', 'Seleciona a página e clica em “Apagar” ou prime Delete; depois exporta o PDF.'],
+      ['Posso apagar várias páginas ao mesmo tempo?', 'Sim, com Ctrl ou Shift selecionas várias, ou todas com Ctrl+A.'],
+      ['Como remover páginas em branco automaticamente?', 'Abre “Remover páginas em branco”, revê as páginas sugeridas e confirma a eliminação.'],
+      ['Posso recuperar uma página apagada?', 'Sim, com “Desfazer” ou Ctrl+Z, enquanto o documento estiver aberto e antes de fechar.'],
+      ['O ficheiro original é alterado?', 'Não. É criado um PDF novo ao exportar.'],
+      ['O PDF é enviado para um servidor?', 'Não. A remoção de páginas é feita no teu browser.'],
+    ],
+    related: ['split', 'organize', 'rotate', 'compress', 'merge'],
+  },
+];

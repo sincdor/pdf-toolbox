@@ -1,0 +1,342 @@
+import type { ToolPageContent } from '../types';
+
+export const toolsCEn: ToolPageContent[] = [
+  {
+    id: 'jpg2pdf', slug: 'jpg-to-pdf', app: 'organize', name: 'JPG to PDF',
+    title: 'JPG to PDF free: convert your photos with no uploads',
+    description: 'Convert JPG and PNG photos into one PDF in your browser, one image per page, in the order you choose. Free, no account and no files sent anywhere.',
+    h1: 'Convert JPG to PDF',
+    intro: 'Turn photos and scanned images into a single PDF that is ready to send. Every image becomes a page, and you can reorder everything before exporting. The conversion runs on your own device.',
+    steps: [
+      'Open the tool and click “Choose files”, or drop your images onto the “Drop PDFs or images here” area. You can pick several images at once.',
+      'Each image shows up as a page. Drag pages to change the order, or use “Move left” and “Move right”.',
+      'If a photo is sideways, select it and use “Rotate right” or “Rotate left”.',
+      'Remove images you do not want with “Delete”; Ctrl+Z brings them back.',
+      'Click “Export PDF”, set the file name and keep the “Normal” format.',
+      'If the file is too large, return to the export dialog and turn on “Reduce file size”.',
+    ],
+    sections: [
+      { h: 'What happens to each image', p: [
+        'Every image is placed on an A4 page. A photo that is wider than tall gets a landscape page, otherwise the page is portrait. The image is scaled to fit entirely inside the page, with no cropping or stretching, and centred. Phone photos are read using the orientation stored in the file.',
+        'Common formats such as JPG and PNG are accepted. HEIC photos from an iPhone have their own page because they need a special decoder. Files in unsupported formats are reported instead of being silently skipped.',
+      ] },
+      { h: 'Typical uses', ul: [
+        'Combine photographed receipts into one PDF for your tax return or bookkeeping.',
+        'Gather the pages of a lease agreement you photographed into a single copy.',
+        'Build an application pack from a diploma, proof of address and other documents that exist only as pictures.',
+        'Send a hand-signed declaration as one attachment instead of several photos in an email.',
+        'Prepare pictures for an online form that accepts only one PDF per submission.',
+      ] },
+      { h: 'Quality and file size', p: [
+        'PNG images are embedded as they are. Other images are redrawn and saved as high-quality JPEG so the text of a photographed document stays readable. A modern phone photo can weigh several megabytes, so a PDF with ten of them can be big. Before uploading to a portal, check the size limit that portal states and, if needed, use the compression options in the export dialog.',
+        'For paper documents, good light and a camera held straight above the sheet improve the result more than any later adjustment.',
+      ] },
+      { h: 'Privacy', p: [
+        'Images are read and converted in your browser. They are not uploaded to any server, no account is required, and once the page has loaded the tool keeps working without an internet connection. Your original files are never modified: exporting always creates a new PDF.',
+      ] },
+      { h: 'If something goes wrong', ul: [
+        'An image will not open: make sure it is an ordinary image and not a damaged file. For an iPhone HEIC photo, use the HEIC to PDF page.',
+        'The order is wrong: select the page and use the move buttons, or drag it into place before exporting.',
+        'The PDF is very heavy: use fewer or smaller photos, or enable compression when exporting.',
+        'Pages have white margins: that is expected, because the image keeps its proportions inside the A4 sheet.',
+      ] },
+    ],
+    faq: [
+      ['How do I convert JPG to PDF without installing anything?', 'Open the tool in your browser, choose the images, put them in order and click “Export PDF”. No installation or account is needed.'],
+      ['Can I put several photos in one PDF?', 'Yes. Each image becomes a page, and you can reorder, rotate and delete pages before exporting.'],
+      ['Are my photos uploaded to a server?', 'No. The conversion happens on your device and the files never leave it.'],
+      ['Does it work with PNG?', 'Yes, PNG and JPG are both accepted. For iPhone HEIC photos, use the dedicated HEIC to PDF page.'],
+      ['What page size do I get?', 'Images are fitted to an A4 page, portrait or landscape depending on the image shape, without cropping or stretching.'],
+      ['Can I mix images and PDFs?', 'Yes. You can add PDFs and images to the same document and export everything as one file.'],
+    ],
+    related: ['heic', 'merge', 'compress', 'organize', 'rotate'],
+  },
+  {
+    id: 'word', slug: 'pdf-to-word', app: 'text', name: 'PDF to Word',
+    title: 'PDF to Word (DOCX) free, with none of your files uploaded',
+    description: 'Convert a PDF to a Word (DOCX) document in your browser, with editable text and some tables. Experimental, free, and your files are never uploaded.',
+    h1: 'Convert PDF to Word (DOCX)',
+    intro: 'Get a Word document containing the text of your PDF so you can edit it. The conversion is experimental and rebuilds the text, so the original layout may not survive. Everything runs on your device.',
+    steps: [
+      'Open the tool and pick your PDF with “Choose files”.',
+      'In the “Convert” group of the toolbar, open “PDF to text”.',
+      'Under “Format”, choose “Word (DOCX, experimental)”. A notice explains what may be lost.',
+      'If you only need some pages, fill in “Page range (empty for all)”, for example 2-5.',
+      'Click “Convert” and follow the page-by-page progress. You can cancel at any time.',
+      'Check the “Preview” and click “Download” to get the .docx file.',
+    ],
+    sections: [
+      { h: 'What the Word file contains', p: [
+        'The document holds the text rebuilt from the PDF: nearby lines grouped into paragraphs, likely headings identified, page breaks kept, and some conservative tables. Styles such as bold and italic are kept when the font name indicates them.',
+        'It is not a faithful copy of the page. Images, complex tables, multiple columns and the exact position of elements can be lost. The app itself warns that the result must be reviewed before you use it.',
+      ] },
+      { h: 'Scanned PDFs and OCR', p: [
+        'If a page is an image, for example a scanned document, the built-in text recognition (OCR) is used, in Portuguese or English depending on the interface language. OCR can confuse similar characters or struggle with tiny print and crooked photos, so read the output carefully, especially numbers, dates and amounts.',
+        'Pages with marks, crops or text edited inside the app are also recognised from the composed page image, so the result matches what you see. Documents with secure redactions do not expose the text that was hidden.',
+      ] },
+      { h: 'When it makes sense', ul: [
+        'Reusing the text of a contract or template to adapt it, knowing you will tidy the formatting.',
+        'Copying a letter or a set of rules into an editor without retyping it.',
+        'Getting searchable text out of an old scanned document so you can quote it.',
+        'If you only need plain text, pick TXT or Markdown in the same dialog; they are more reliable than Word.',
+      ] },
+      { h: 'Privacy', p: [
+        'The PDF is read and converted in your browser, and the Word file is generated right there. Nothing is sent to a server, you need no account, and after the page loads it also works offline. The Word writer is only loaded when you choose that format.',
+      ] },
+      { h: 'Troubleshooting', ul: [
+        'Text contains errors: the page is probably a scan. Try a better quality file or correct the text by hand.',
+        'A table looks misaligned: for tables, try PDF to Excel, which lets you adjust columns.',
+        'The PDF has a password: enter it when the app asks.',
+        'Conversion is slow: long or scanned documents need OCR, which takes longer. Use the page range to convert in parts.',
+      ] },
+    ],
+    faq: [
+      ['Can I convert PDF to Word for free?', 'Yes. It is free, needs no account and runs in your browser. It is experimental, so always review the result.'],
+      ['Does Word keep the PDF formatting?', 'Not faithfully. Text, paragraphs, some headings and some tables are kept, but images and layout may be lost.'],
+      ['Does it work on scanned PDFs?', 'Yes, using OCR in Portuguese or English, but recognition can contain mistakes you should correct.'],
+      ['Is my PDF sent to a server?', 'No. The conversion happens on your device.'],
+      ['Can I convert only some pages?', 'Yes. Enter a range such as 1-3 in the “Page range” field.'],
+      ['Are there simpler alternatives to Word?', 'The same dialog also offers TXT and Markdown, which are simpler and more dependable.'],
+    ],
+    related: ['pdftotext', 'excel', 'ocr', 'translate', 'edittext'],
+  },
+  {
+    id: 'excel', slug: 'pdf-to-excel', app: 'tables', name: 'PDF to Excel',
+    title: 'PDF to Excel (XLSX, CSV) free, with no files uploaded',
+    description: 'Convert PDF tables to Excel (XLSX) or CSV in your browser: detect the tables, adjust the columns and download. Free, and your files are never uploaded.',
+    h1: 'Convert PDF to Excel (XLSX and CSV)',
+    intro: 'Pull the tables out of a PDF that has selectable text and into a spreadsheet. You review the detected tables, adjust the column boundaries and download XLSX or CSV, without uploading the document.',
+    steps: [
+      'Open the tool and pick your PDF with “Choose files”.',
+      'In the “Convert” group open “PDF to Excel” and click “Detect tables”.',
+      'Wait while pages are analysed; at the end you see how many tables were found and how many pages were skipped.',
+      'Select the tables you want and check the cell preview.',
+      'If columns are split in the wrong places, adjust the “Column boundaries”, or use “Add boundary” and “Remove”.',
+      'Click “Download XLSX” or “Download CSV”.',
+    ],
+    sections: [
+      { h: 'How detection works', p: [
+        'The tool reads the selectable text of the PDF and looks for aligned rows and columns. Each candidate table is listed with its page number, and you choose which ones to export. Because detection is approximate, the app asks you to review the results, and column positions are editable, measured in points.',
+        'In XLSX every chosen table gets its own sheet. In CSV the tables are combined in one file, separated by blank rows. To stop a spreadsheet from running unexpected formulas, the CSV neutralises cells that begin with characters such as an equals sign.',
+      ] },
+      { h: 'Numbers and dates', p: [
+        'Only unambiguous numbers with a decimal point and ISO dates (2024-03-05) are treated as numbers and dates. Values written as “1.234,56” stay as text, so you may need to convert them inside the spreadsheet. This is a cautious choice so that values are never changed by accident.',
+      ] },
+      { h: 'Where it helps', ul: [
+        'Moving the lines of a statement or an expense list into a sheet so you can sum and sort them.',
+        'Reworking a budget table received as a PDF.',
+        'Collecting the figures of a price list or a rent schedule.',
+        'Preparing data for bookkeeping or a tax return without typing it by hand.',
+      ] },
+      { h: 'Important limits', ul: [
+        'Scanned pages are not run through OCR in this tool: if the PDF is a picture, there is no text to read.',
+        'Pages edited in the app, or containing forms, annotations or content that cannot be extracted safely, are skipped.',
+        'Merged cells and cells spanning several lines may be misread.',
+        'You can cancel the analysis, but a single page operation can take a moment to stop.',
+      ] },
+      { h: 'Privacy', p: [
+        'Analysis and file creation happen in the browser. The PDF is not uploaded, there is no account, and after the first load the tool works offline.',
+      ] },
+    ],
+    faq: [
+      ['How do I turn a PDF table into Excel?', 'Open the PDF, choose “PDF to Excel”, click “Detect tables”, check the columns and download the XLSX.'],
+      ['Can I convert a scanned PDF?', 'Not with this tool, because it does not perform OCR. The PDF needs selectable text.'],
+      ['What is the difference between XLSX and CSV?', 'XLSX keeps each table on its own sheet. CSV puts the tables into one text file.'],
+      ['Do numbers stay numbers?', 'Only numbers with an unambiguous decimal point and ISO dates do. The rest stay as text and can be converted in the spreadsheet.'],
+      ['Can I fix wrongly detected columns?', 'Yes. Adjust, add or remove column boundaries before downloading.'],
+      ['Is the file sent over the internet?', 'No. Everything is done on your device.'],
+    ],
+    related: ['word', 'pdftotext', 'ocr', 'extractimages', 'compare'],
+  },
+  {
+    id: 'protect', slug: 'protect-pdf', app: 'export', name: 'Protect PDF',
+    title: 'Protect PDF with a password, and your files stay private',
+    description: 'Protect a PDF with a password and AES-256 encryption directly in your browser, with printing and copying permissions. Free, and the file is never uploaded.',
+    h1: 'Protect a PDF with a password',
+    intro: 'Set an opening password so only people who know it can read the PDF. The encryption is applied at export time, in your browser, and the document never leaves your device.',
+    steps: [
+      'Open the tool and pick the PDF with “Choose files”. Arrange the pages first if you wish.',
+      'Click “Export PDF”.',
+      'Turn on “Protect with a password”.',
+      'Type the “Opening password” and repeat it in “Confirm password”. Use “Show passwords” to check what you typed.',
+      'Optionally set an “Owner password (optional)” and decide whether to allow printing, copying text and images, and editing.',
+      'Export and save the file. Open it in a PDF reader to confirm it asks for the password.',
+    ],
+    sections: [
+      { h: 'What is applied', p: [
+        'The exported PDF is encrypted with AES-256 using the PDF library bundled with the app. The opening password is required to see the content. Each password may be up to 127 bytes in UTF-8, which means fewer characters if you use accents or symbols.',
+        'The owner password is optional. If you leave it out, the app generates a random one that is never stored, so nobody can use it. It must differ from the opening password.',
+      ] },
+      { h: 'Permissions: what they can and cannot do', p: [
+        'You can switch off printing, copying of text and images, and editing. These permissions are written into the file, but they rely on the PDF reader honouring them. They are not a technical barrier against software that ignores them. The strong protection is the opening password.',
+      ] },
+      { h: 'Good practice', ul: [
+        'Choose a long password you do not use elsewhere. A phrase of several words is both stronger and easier to remember.',
+        'Send the password through a different channel than the PDF, such as a text message rather than the same email.',
+        'Keep the password in a password manager. If you lose it, the app cannot recover it.',
+        'For documents that contain a tax number, an IBAN or an ID card copy, a password is an extra layer: before sharing, consider redacting what the recipient does not need to see.',
+        'Check that the recipient, such as a portal or an office, accepts protected PDFs, because some systems cannot open them.',
+      ] },
+      { h: 'Privacy', p: [
+        'The password and the document stay in the browser. Neither is sent to a server and the encryption is done locally. The app does not keep the password after you export. If your browser does not allow secure cryptography, an error appears and the file is not protected.',
+      ] },
+      { h: 'Troubleshooting', ul: [
+        '“Could not protect the PDF” appears: make sure the browser allows secure cryptography and is up to date.',
+        '“The opening passwords do not match”: retype both with “Show passwords” on.',
+        'You already have a protected PDF and want to change it: open it with the password and export again, with a new password or none.',
+      ] },
+    ],
+    faq: [
+      ['How do I put a password on a PDF?', 'Open the PDF, click “Export PDF”, turn on “Protect with a password”, set the password and export.'],
+      ['Which encryption is used?', 'AES-256, applied in your browser when you export.'],
+      ['Can I recover a forgotten password?', 'No. The app does not store the password and cannot recover it, so keep it somewhere safe.'],
+      ['Is the PDF uploaded to a server to be protected?', 'No. Protection is done locally on your device.'],
+      ['Are the print and copy permissions foolproof?', 'No. They depend on the PDF reader respecting them; the main protection is the opening password.'],
+      ['How long can the password be?', 'Up to 127 bytes in UTF-8; accents and symbols take more than one byte.'],
+      ['Can I protect several PDFs at once?', 'Yes, batch processing has a password option for protecting PDFs.'],
+    ],
+    related: ['unlock', 'redact', 'batch', 'compress', 'personaldata'],
+  },
+  {
+    id: 'unlock', slug: 'unlock-pdf', app: 'organize', name: 'Unlock PDF',
+    title: 'Unlock PDF with the password you know, with no uploads',
+    description: 'Open a protected PDF with the password you already know and export a copy without protection, all in your browser. Free, and the file is never uploaded.',
+    h1: 'Unlock a password-protected PDF',
+    intro: 'If you already have the password, you can open the PDF and export a copy that no longer asks for it. This tool does not guess or crack passwords: it needs the correct one. Everything happens on your device.',
+    steps: [
+      'Open the tool and pick the PDF with “Choose files”.',
+      'When “Open protected PDF” appears, type the “Password” and click “Open”. A wrong one shows “Incorrect password. Try again.”',
+      'Arrange the pages if you like: rotate, delete or reorder.',
+      'Click “Export PDF” and leave “Protect with a password” switched off.',
+      'Save the new file. When you open it, it no longer asks for a password.',
+    ],
+    sections: [
+      { h: 'What this tool does and does not do', p: [
+        'It removes the need to type the password each time you open the file, provided you know it. It does not recover forgotten passwords, does not bypass protection on files that are not yours and does not try to guess. If you do not know the password, there is no way to open the PDF here.',
+        'Use it only on documents that are yours or that you are allowed to unlock, such as a protected bank statement whose password was given to you.',
+      ] },
+      { h: 'What the exported file looks like', p: [
+        'Pages of a protected PDF are converted to images on export. That means text is no longer selectable or searchable, and form fields can no longer be edited. While the document is open, form fields are read-only. The result looks like the original but behaves more like a scan.',
+        'As a consequence the file may end up larger than the original. If you need to shrink it, use “Reduce file size” when exporting. If you need searchable text again, run the result through the OCR tool.',
+      ] },
+      { h: 'Use cases', ul: [
+        'Keeping a password-free copy of a receipt or statement for your personal archive.',
+        'Merging a protected PDF with other documents into one file after opening it with its password.',
+        'Signing a protected document whose password you were given.',
+        'Removing protection before submitting a file to a portal that rejects protected PDFs.',
+      ] },
+      { h: 'Privacy', p: [
+        'The password you type is used in your browser to open the file. Neither the PDF nor the password is sent to a server. Once the page has loaded the tool also works offline.',
+      ] },
+      { h: 'Troubleshooting', ul: [
+        'The password is rejected: check capitals, spaces and accents, or try typing it with autocorrect off.',
+        'I want to keep selectable text: pages of protected PDFs are always exported as images; use OCR afterwards.',
+        'The PDF seems damaged: try opening it in another reader to see whether the file itself is intact.',
+      ] },
+    ],
+    faq: [
+      ['How do I remove the password from a PDF?', 'Open it in the app with the correct password and export a copy with “Protect with a password” switched off.'],
+      ['Can I unlock a PDF without knowing the password?', 'No. The tool needs the correct password and does not try to guess or bypass it.'],
+      ['Is the text still selectable after unlocking?', 'No. Pages of protected PDFs are exported as images; you can use OCR to get searchable text again.'],
+      ['Is the unlocked PDF sent to a server?', 'No. Everything happens in your browser.'],
+      ['Do form fields still work?', 'No. In protected PDFs fields are read-only and cannot be edited after export.'],
+      ['Is it legal to unlock a PDF?', 'Only use the tool on your own files or with permission from whoever protected them.'],
+    ],
+    related: ['protect', 'ocr', 'compress', 'merge', 'sign'],
+  },
+  {
+    id: 'rotate', slug: 'rotate-pdf', app: 'organize', name: 'Rotate PDF',
+    title: 'Rotate PDF online free, without uploading your files',
+    description: 'Rotate PDF pages 90 degrees left or right and save a new PDF, all in your browser. Fix sideways pages, free and without uploading your files anywhere.',
+    h1: 'Rotate pages in a PDF',
+    intro: 'Fix scanned pages that came out sideways or upside down and save the result as a new PDF. You can rotate one page, several or all of them, and the change is only applied at export, leaving the original untouched.',
+    steps: [
+      'Open the tool and pick your PDF with “Choose files”.',
+      'Click a page to select it. Use Ctrl or Shift to pick several, or Ctrl+A to pick them all.',
+      'Choose “Rotate right” or “Rotate left”; each click turns the page 90 degrees. There are buttons on the page thumbnail as well.',
+      'Check the thumbnail to see that the orientation is right. If you slipped, press Ctrl+Z to undo.',
+      'Click “Export PDF” and save the file.',
+    ],
+    sections: [
+      { h: 'When rotating helps', p: [
+        'The most common case is a scanner that picked up a sheet in landscape or fed it upside down. Another is a PDF where just one page, such as a map or a chart, was created in landscape. It also happens with photographed documents converted to PDF.',
+        'If you have mixed portrait and landscape pages and want one consistent orientation, select only the pages that are sideways and rotate them.',
+      ] },
+      { h: 'Practical examples', ul: [
+        'Straightening a scanned lease in which one sheet ended up sideways.',
+        'Turning a photographed receipt the right way up before adding it to a tax folder.',
+        'Aligning the backs of a double-sided scan after using “Interleave” to merge fronts and backs.',
+        'Fixing one page before you sign or number it.',
+      ] },
+      { h: 'What changes in the file', p: [
+        'The rotation is applied as a change to the page orientation, with no loss of quality and no change to the text, which stays selectable. If you rotate the same page several times the turns add up. Rotation is part of the workspace edits and is reflected in everything you do next, such as signing, numbering or cropping, because marks use the already corrected orientation.',
+        'The original is never modified: only the exported PDF has the rotated pages. If you export just a selection, the other pages are not included in the new file.',
+      ] },
+      { h: 'Privacy', p: [
+        'Rotation happens in the browser. The PDF is not sent to any server, no account is needed, and the tool keeps working offline after the first load.',
+      ] },
+      { h: 'Troubleshooting', ul: [
+        'The page rotates but the viewer still shows the old orientation: wait a moment, thumbnails refresh after the rotation is applied.',
+        'I rotated the wrong page: press Ctrl+Z or rotate it back the other way.',
+        'I want to rotate every page: press Ctrl+A and then use a rotate button.',
+        'The PDF has a password: enter it when the app asks; the exported result will be made of images.',
+      ] },
+    ],
+    faq: [
+      ['How do I rotate a page in a PDF?', 'Select the page and click “Rotate right” or “Rotate left”, then export.'],
+      ['Can I rotate just one page?', 'Yes. Select only that page; the others stay as they are.'],
+      ['Does rotating change my original file?', 'No. The original stays intact and a new PDF is created on export.'],
+      ['Is the text still selectable after rotating?', 'Yes. Rotation does not turn text into an image.'],
+      ['Can I rotate all pages at once?', 'Yes. Select everything with Ctrl+A and rotate.'],
+      ['Is the PDF uploaded to a server?', 'No. Everything is done in your browser.'],
+    ],
+    related: ['organize', 'removepages', 'merge', 'crop', 'split'],
+  },
+  {
+    id: 'removepages', slug: 'remove-pdf-pages', app: 'organize', name: 'Remove PDF pages',
+    title: 'Remove PDF pages free: delete pages with no uploads',
+    description: 'Delete pages from a PDF, find blank and duplicate pages, and export a cleaner PDF, all in your browser. Free, and your files are never uploaded anywhere.',
+    h1: 'Remove pages from a PDF',
+    intro: 'Delete the pages you do not want, including blank and duplicate ones, and export a new PDF. Everything runs in your browser, and you can undo any deletion before you export.',
+    steps: [
+      'Open the tool and pick your PDF with “Choose files”.',
+      'Select the pages to delete: click one, use Ctrl or Shift for several, and watch the “… selected” counter.',
+      'Click “Delete” or press the Delete key. A notification appears with an “Undo” option.',
+      'To clear empty pages, open “Remove blank pages” in the “Pages” group and review the suggested selection.',
+      'For repeated pages, open “Find duplicate pages” and confirm in “Confirm deletion”.',
+      'Click “Export PDF” and save the file without the deleted pages.',
+    ],
+    sections: [
+      { h: 'Three ways to remove pages', ul: [
+        'By hand: select and delete. This is the most direct way when you know exactly which pages to drop.',
+        'Blank pages: the analysis suggests nearly empty pages, with an adjustable “Sensitivity”. Review the thumbnails before deleting; pages with marks are never selected automatically.',
+        'Duplicate pages: the tool groups similar pages and suggests keeping the first of each group. The comparison is visual, so always confirm with your own eyes.',
+      ] },
+      { h: 'When people use it', p: [
+        'After scanning on a duplex scanner you often end up with blank backs that only add weight. It is also common to receive a PDF with a company cover page you do not want to forward, or a file with one page repeated by mistake.',
+        'Dropping unnecessary attachment pages also reduces the size before you upload a document. If you want to keep a range and create several files instead, the split tool is a better fit.',
+      ] },
+      { h: 'Staying safe', p: [
+        'Nothing is deleted from the original file. Pages leave only the working document and the exported PDF, and you can bring them back with Ctrl+Z while the document stays open. One important caveat: removing pages does not hide sensitive information that remains on the pages you keep. For that, use secure redaction.',
+        'Detection of blank and duplicate pages is also approximate: scans with shadows or very faint text can fool the analysis. That is why the app asks you to review and confirm.',
+      ] },
+      { h: 'Privacy', p: [
+        'Page analysis and export take place in the browser. Documents are not uploaded, there are no accounts, and the tool works without a network once loaded.',
+      ] },
+      { h: 'Troubleshooting', ul: [
+        'I deleted too many pages: use “Undo” in the notification or Ctrl+Z.',
+        'The blank-page analysis found nothing: raise the “Sensitivity” and review again.',
+        'A nearly empty page was not suggested: it may have marks or scanner noise; select it manually.',
+      ] },
+    ],
+    faq: [
+      ['How do I delete a page from a PDF?', 'Select the page and click “Delete” or press Delete, then export the PDF.'],
+      ['Can I delete several pages at once?', 'Yes. Use Ctrl or Shift to select several, or Ctrl+A for all.'],
+      ['How do I remove blank pages automatically?', 'Open “Remove blank pages”, review the suggested pages and confirm the deletion.'],
+      ['Can I recover a deleted page?', 'Yes, with “Undo” or Ctrl+Z while the document is still open.'],
+      ['Is the original file changed?', 'No. A new PDF is created when you export.'],
+      ['Is the PDF sent to a server?', 'No. Removing pages is done in your browser.'],
+    ],
+    related: ['split', 'organize', 'rotate', 'compress', 'merge'],
+  },
+];

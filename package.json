@@ -1,0 +1,22 @@
+{
+  "name": "pdf-toolbox",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "postinstall": "npm ci --prefix src/main/webui",
+    "dev": "node src/main/webui/local.mjs dev",
+    "dev:app": "node src/main/webui/local.mjs dev app",
+    "dev:site": "node src/main/webui/local.mjs dev site",
+    "preview": "node src/main/webui/local.mjs preview",
+    "build": "npm run build:app && npm run build:site",
+    "build:app": "npm --prefix src/main/webui run build",
+    "build:site": "npm --prefix src/main/webui run build:site",
+    "typecheck": "npm --prefix src/main/webui run typecheck",
+    "test": "npm --prefix src/main/webui test",
+    "browser:install": "npm --prefix src/main/webui run browser:install",
+    "test:e2e": "npm --prefix src/main/webui run test:e2e",
+    "verify": "npm run typecheck && node src/main/webui/local.mjs verify && npm test",
+    "verify:full": "npm run verify && npm run browser:install && npm run test:e2e"
+  }
+}

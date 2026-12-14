@@ -1,0 +1,6 @@
+pten vocab main-workspace/translations-models/75fa56af-540e-4a56-8a9f-1317ae7a9c61.spm 2326a27577b5ffa0b822c55fe850986961728097521de35fcc186f7d6dce72d4 vocab.pten.spm
+pten lex main-workspace/translations-models/013e0ebf-3d6b-4723-b83e-0e00ed29477f.bin 702d9b09fbc020168998bb81afc927e74262f5a1455e9b443608a5d8efa4b52d lex.50.50.pten.s2t.bin
+pten model main-workspace/translations-models/dc4327ec-9ebc-4c12-8037-48cd30f3076d.bin b4a1fd101f59ca258bfb051a3a4e5762497b9f91d7e74f28b7a2d68dc075f8fa model.pten.intgemm.alphas.bin
+enpt lex main-workspace/translations-models/be3a2e24-b12e-4c0e-b07a-c7b0ba6ab421.bin dd0e64865277f0a1cf15a26a5b50e9e0570235afd8dab7c5e0249ad7057531d6 lex.50.50.enpt.s2t.bin
+enpt vocab main-workspace/translations-models/745bff57-f929-41d9-8f0f-913513cfd334.spm 2326a27577b5ffa0b822c55fe850986961728097521de35fcc186f7d6dce72d4 vocab.enpt.spm
+enpt model main-workspace/translations-models/b268bf87-94b6-4893-9da1-c4e75284ace7.bin 8fb05a27509bea3f67d2f59506485584d5cdbdcafa82b251576c27e91bd7011e model.enpt.intgemm.alphas.bin

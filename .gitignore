@@ -1,0 +1,23 @@
+target/
+.quinoa/
+node_modules/
+src/main/webui/dist/
+.idea
+*.iml
+.vscode
+.DS_Store
+src/main/webui/dist-site/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.aws/
+.npmrc
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+.vercel/
+src/main/webui/.preview/
